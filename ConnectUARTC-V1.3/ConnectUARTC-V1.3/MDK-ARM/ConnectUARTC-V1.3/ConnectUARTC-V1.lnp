@@ -1,0 +1,28 @@
+--cpu Cortex-M3
+"connectuartc-v1.3\startup_stm32f103xb.o"
+"connectuartc-v1.3\24cxxx.o"
+"connectuartc-v1.3\max7219_lib.o"
+"connectuartc-v1.3\main.o"
+"connectuartc-v1.3\stm32f1xx_it.o"
+"connectuartc-v1.3\stm32f1xx_hal_msp.o"
+"connectuartc-v1.3\stm32f1xx_hal_gpio_ex.o"
+"connectuartc-v1.3\stm32f1xx_hal_i2c.o"
+"connectuartc-v1.3\stm32f1xx_hal.o"
+"connectuartc-v1.3\stm32f1xx_hal_rcc.o"
+"connectuartc-v1.3\stm32f1xx_hal_rcc_ex.o"
+"connectuartc-v1.3\stm32f1xx_hal_gpio.o"
+"connectuartc-v1.3\stm32f1xx_hal_dma.o"
+"connectuartc-v1.3\stm32f1xx_hal_cortex.o"
+"connectuartc-v1.3\stm32f1xx_hal_pwr.o"
+"connectuartc-v1.3\stm32f1xx_hal_flash.o"
+"connectuartc-v1.3\stm32f1xx_hal_flash_ex.o"
+"connectuartc-v1.3\stm32f1xx_hal_exti.o"
+"connectuartc-v1.3\stm32f1xx_hal_spi.o"
+"connectuartc-v1.3\stm32f1xx_hal_tim.o"
+"connectuartc-v1.3\stm32f1xx_hal_tim_ex.o"
+"connectuartc-v1.3\stm32f1xx_hal_uart.o"
+"connectuartc-v1.3\system_stm32f1xx.o"
+--strict --scatter "ConnectUARTC-V1.3\ConnectUARTC-V1.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "ConnectUARTC-V1.map" -o ConnectUARTC-V1.3\ConnectUARTC-V1.3
